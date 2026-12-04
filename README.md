@@ -300,8 +300,6 @@ Used by the [audiobook](#audiobook-workflow) and [playlist](#playlist-workflow) 
 3. When the page says **You're signed in**, switch back to the app — it finishes signing in by itself. There's no code to copy, and your password is never entered into the app.
 4. Click **Upload to Yoto** and the app handles the rest: uploading audio, icons, and creating a ready-to-play playlist on your card.
 
-> **"This app is not verified by Yoto"** — you'll see this warning on the Authorize App page. It's expected: Yoto only verifies third-party apps once they have an established base of regular users, so new apps like this one show it for now. YotoBookMaker asks only to manage your Make Your Own content and to stay signed in. The page also lists "account details, including email address, region and language" — YotoBookMaker doesn't ask for these, and never reads or stores them.
-
 Your sign-in is saved securely in the macOS Keychain so you only need to do it once.
 
 Sign-in briefly uses port 8787 on your Mac to receive the reply from Yoto's page. If another app is using that port, the app asks you to close it and try again.
