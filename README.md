@@ -305,7 +305,6 @@ Your sign-in is saved securely in the macOS Keychain so you only need to do it o
 Sign-in briefly uses port 8787 on your Mac to receive the reply from Yoto's page. If another app is using that port, the app asks you to close it and try again.
 
 ![](images/YotoSign-in.png)
-![](images/YotoAuthorize.png)
 ![](images/YotoSignedIn.png)
 ![](images/Connected.png)
 ![](images/UploadYoto.png)
